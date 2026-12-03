@@ -1,0 +1,5 @@
+export const experience = [
+  { type: "Independent technical experience", role: "Technology & Digital Operations", organization: "FREEFALLER", dates: "July 2026 – Present", description: "Led technology and digital operations across Shopify development, custom theme integrations and e-commerce infrastructure. Worked on analytics, SEO, digital marketing technologies and AI automation workflows." },
+  { type: "Professional experience", role: "Junior Machine Learning Engineer", organization: "Bungee Tech", dates: "September 2022 – March 2023", description: "Developed and maintained machine learning workflows on AWS with Python and PySpark. Built ETL pipelines, queried and validated data with Amazon Athena and S3, engineered a KNN-based product-matching solution, and automated workflows with Lambda, EC2 and Step Functions." },
+  { type: "Internship", role: "Machine Learning Engineer Intern", organization: "Bungee Tech", dates: "February 2022 – August 2022", description: "Supported machine learning workflows in Python and PySpark, AWS ETL processes, data validation and automation of data-processing and model-execution pipelines." },
+];
