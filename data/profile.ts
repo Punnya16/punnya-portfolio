@@ -9,5 +9,5 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/punnya-bhatnagar-tech16/",
   resumeUrl: "/resume/Punnya-Bhatnagar-Resume.pdf",
   summary: "AI/ML Engineer with hands-on experience building machine learning workflows, cloud data pipelines and AI applications. I work across Python, PySpark, SQL, AWS, NLP, LLMs and retrieval-augmented generation, with a practical focus on turning business needs into reliable technical systems.",
-  canonicalBaseUrl: "https://punnya-portfolio-punnya1.vercel.app",
+  canonicalBaseUrl: "https://punnya-portfolio.vercel.app",
 };
